@@ -1,0 +1,14 @@
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\06_Helloworld.GeneratedMSBuildEditorConfig.editorconfig
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\06_Helloworld.AssemblyInfoInputs.cache
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\06_Helloworld.AssemblyInfo.cs
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\06_Helloworld.csproj.CoreCompileInputs.cache
+C:\06\06_Helloworld\06_Helloworld\bin\Debug\net8.0\06_Helloworld.exe
+C:\06\06_Helloworld\06_Helloworld\bin\Debug\net8.0\06_Helloworld.deps.json
+C:\06\06_Helloworld\06_Helloworld\bin\Debug\net8.0\06_Helloworld.runtimeconfig.json
+C:\06\06_Helloworld\06_Helloworld\bin\Debug\net8.0\06_Helloworld.dll
+C:\06\06_Helloworld\06_Helloworld\bin\Debug\net8.0\06_Helloworld.pdb
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\06_Helloworld.dll
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\refint\06_Helloworld.dll
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\06_Helloworld.pdb
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\06_Helloworld.genruntimeconfig.cache
+C:\06\06_Helloworld\06_Helloworld\obj\Debug\net8.0\ref\06_Helloworld.dll
